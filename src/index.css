@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand: #3b82f6;
+  --color-brand-glow: rgba(59, 130, 246, 0.5);
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-black text-white selection:bg-brand selection:text-white;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+}
+
+@layer components {
+  .glass {
+    @apply bg-white/5 backdrop-blur-xl border border-white/10;
+  }
+  
+  .glass-dark {
+    @apply bg-black/40 backdrop-blur-2xl border border-white/5;
+  }
+
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-blue-400 via-purple-400 to-blue-600;
+  }
+
+  .btn-primary {
+    @apply relative px-8 py-3 rounded-full bg-brand overflow-hidden transition-all duration-300 hover:shadow-[0_0_20px_rgba(59,130,246,0.4)] active:scale-95;
+  }
+
+  .glow-border {
+    position: relative;
+  }
+
+  .glow-border::after {
+    content: "";
+    @apply absolute inset-0 rounded-[inherit] border border-white/20 transition-opacity duration-500;
+  }
+
+  .glow-border:hover::after {
+    @apply border-brand opacity-100 shadow-[0_0_15px_rgba(59,130,246,0.3)];
+  }
+}
+
+.mask-fade-in {
+  mask-image: linear-gradient(to bottom, transparent, black 20%, black 80%, transparent);
+}

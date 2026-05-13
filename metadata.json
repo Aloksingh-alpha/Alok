@@ -1,0 +1,14 @@
+{
+  "name": "Aeterna AI - Digital Evolution Agency",
+  "description": "Premium AI-powered digital agency platform featuring futuristic UI/UX, AI consultation agents, and automated client management systems.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "AI-powered Business Analysis",
+    "Automated Proposal Generation",
+    "Client Management Portal",
+    "Real-time Collaboration"
+  ]
+}
